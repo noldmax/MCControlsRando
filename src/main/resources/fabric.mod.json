@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "controlsrando",
+	"version": "${version}",
+	"name": "Controls Rando",
+	"description": "Randomizes your control keybinds on a timer. Run /controlsrando start to begin the chaos.",
+	"authors": [
+		"noldmax"
+	],
+	"contact": {
+		"sources": "https://github.com/noldmax/MCControlsRando"
+	},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.controlsrando.ControlsRandoClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "controlsrando.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
