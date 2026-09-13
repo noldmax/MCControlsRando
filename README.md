@@ -7,7 +7,7 @@ A Fabric mod for Minecraft 26.2 that randomizes your control keybinds every 60 s
 - `/controlsrando start` — captures your current control bindings and starts shuffling them every 60 seconds.
 - `/controlsrando stop` — stops the chaos and restores your original bindings.
 
-Each shuffle assigns every control a random key from a standard 60% keyboard, excluding Ctrl, Win/Super, Alt, Fn, Caps Lock, and Escape. No key is ever assigned to two different actions at once.
+Each shuffle assigns every control a random key from a standard 60% keyboard, excluding Ctrl, Win/Super, Alt, Fn, Caps Lock, and Escape. No key is ever assigned to two different actions at once. Fullscreen is left untouched so you don't get bounced out of the game mid-shuffle.
 
 ## Building
 

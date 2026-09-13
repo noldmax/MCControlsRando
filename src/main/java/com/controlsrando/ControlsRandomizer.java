@@ -6,6 +6,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
+import java.util.Set;
 
 import org.lwjgl.glfw.GLFW;
 
@@ -63,6 +64,9 @@ public class ControlsRandomizer {
 		return List.copyOf(keys);
 	}
 
+	// Controls left untouched by the randomizer, by their vanilla translation key.
+	private static final Set<String> EXCLUDED_KEYS = Set.of("key.fullscreen");
+
 	private final Random random = new Random();
 	private final Map<KeyMapping, InputConstants.Key> originalKeys = new LinkedHashMap<>();
 	private boolean active = false;
@@ -77,6 +81,7 @@ public class ControlsRandomizer {
 
 		originalKeys.clear();
 		for (KeyMapping mapping : client.options.keyMappings) {
+			if (EXCLUDED_KEYS.contains(mapping.getName())) continue;
 			originalKeys.put(mapping, ((KeyMappingAccessor) mapping).controlsrando$getKey());
 		}
 
